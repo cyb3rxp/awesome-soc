@@ -80,6 +80,7 @@ This page deals with SOC detection engineering and management (detection use cas
 * [EventLog Compendium](https://eventlog-compendium.streamlit.app/)
 * Michel de Crevoisier, [Microsoft Eventlog mindmap](https://github.com/mdecrevoisier/Microsoft-eventlog-mindmap)
 * RULER project, [forensics tracks of common security tools](https://ruler-project.github.io/)
+* [SIEMBench](https://siembench.com) — free, client-side Windows Event ID reference with ready-to-use Splunk SPL, Sentinel KQL, and PowerShell detection queries, plus SOC analyst utilities.
 
 ## IT best practices for SOC engineering
 * Atlassian, [CI/CD/CD](https://www.atlassian.com/continuous-delivery/principles/continuous-integration-vs-delivery-vs-deployment)
