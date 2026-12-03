@@ -283,6 +283,7 @@ NB: this is mainly for red/purpleteaming activities.
 * [The best BlackHat and DefCon talks of all time](https://portswigger.net/daily-swig/the-best-black-hat-and-def-con-talks-of-all-time)
 * Paul Jerimy, [Security certification roadmap](https://pauljerimy.com/security-certification-roadmap/)
 * List of the expected legit system services to be found on a Windows 10/11 box, [my Git page](https://github.com/cyb3rxp/awesome-soc/blob/main/legit_Windows_services.md)
+* Breachwall: Network Defense, [strategy game on Steam](https://store.steampowered.com/app/5517840/): defend a network graph against real attack vectors (phishing, supplier updates, IoT botnets) using real-world controls (segmentation, 2FA, backups, SIEM); Workshop maps of 8 real incidents (WannaCry, NotPetya, Mirai...) each end with what would have stopped the attack. A light, game-based way to discuss defense priorities, e.g. with junior analysts; [paid]
 
  
 # End
