@@ -25,6 +25,7 @@ This page deals with IT/cybersecurity watch (recommended sources and tools)
     
 * Known exploited vulnerabilities +0days: 
   * [CISA catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+  * [Infra EOL & CISA KEV Directory](https://github.com/AzureSkyProject/infra-eol-and-cisa-kev-directory) — MIT-licensed JSON/CSV dataset of 36 enterprise infrastructure software EOL schedules (190 release cycles) and 19 CISA KEV baseline mappings.
   * [Top 0days "in the wild"](https://docs.google.com/spreadsheets/d/1lkNJ0uQwbeC1ZTRrxdtuPLCIl7mlUreoKfSIgajnSyY/edit?gid=1331951416#gid=1331951416)
   * [ZeroDayClocl](https://zerodayclock.com/)
 * LinkedIn / Twitter:
