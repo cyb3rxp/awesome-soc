@@ -101,6 +101,7 @@ The provided recommendations are based on experience and search.
   * My recommendation for local one:
      * Windows 10 native Sandbox, with [automation](https://megamorf.gitlab.io/2020/07/19/automating-the-windows-sandbox/).
      * Linux/Docker : [CISA Thorium](https://github.com/cisagov/thorium?tab=readme-ov-file)
+  * Self-hosted remote browser isolation (commercial): [BrowserBox](https://browserbox.io/go/int-awesome-soc?to=evaluate) - Self-hosted Chromium isolation with DLP controls, remote DevTools, Tor routing, and flipbook capture for safe URL and PDF triage.
 * **Forensics and reverse-engineering tools suite**:
   * My recommendations: [SIFT Workstation](https://www.sans.org/tools/sift-workstation/), or [Tsurugi](https://tsurugi-linux.org/);
   * My recommendation for reverse engineering and malware analysis, under Windows: [FireEye Flare-VM](https://github.com/mandiant/flare-vm);
