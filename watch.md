@@ -21,6 +21,7 @@ This page deals with IT/cybersecurity watch (recommended sources and tools)
   * [PacketStorm Security](https://packetstorm.news/rss/news)
   * Kaspersky [SecureList](https://securelist.com/feed/)
   * [ProofPoint](https://www.proofpoint.com/us/rss.xml)
+  * Intezer [Research blog](https://research.intezer.com/blog/index.xml) (malware analysis and threat research)
   * [Defend.Network](https://defend.network/feed.xml) (free daily cyber threat briefings and weekly vulnerability reports)
     
 * Known exploited vulnerabilities +0days: 
