@@ -36,7 +36,7 @@ This page deals with SOC detection engineering and management (detection use cas
   * Splunk [Stories for Office 365](https://research.splunk.com/stories/office_365_collection_techniques/)
   * [Michel De Crevoisier's Git](https://github.com/mdecrevoisier/SIGMA-detection-rules)
   * [SOC Prime](https://socprime.com/)
-  * [SOC & SIEM Fundamentals](https://github.com/Mitigating-attack/soc-siem-fundamentals) — 137 explained, vendor-neutral detection rules (Windows, Linux, Entra ID, email/phishing, EDR & ransomware early warnings) with MITRE ATT&CK mapping, false-positive notes and 20 Sigma conversions validated with `sigma check`; written for SOC beginners, with a learning path and stable rule IDs.
+  * [SOC & SIEM Fundamentals](https://github.com/Mitigating-attack/soc-siem-fundamentals) — 151 explained, vendor-neutral detection rules (Windows, Linux, Entra ID, email/phishing, EDR & ransomware early warnings) with MITRE ATT&CK mapping, false-positive notes and 20 Sigma conversions validated with `sigma check`; written for SOC beginners, with a learning path and stable rule IDs.
 
 ## SIEM standards
 * Yogosha, [SIGMA Rules: how to standardize detections for any SIEM](https://yogosha.com/blog/sigma-rules/)
