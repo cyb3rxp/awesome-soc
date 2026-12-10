@@ -64,6 +64,7 @@ https://www.nist.gov/document/supplementnicespecialtyareasandworkroleksasandtask
 
 ## Hands-on trainings
 * Cybersecurity101, [Security Monitoring Labs](https://cybersecurity101.net/labs/security-monitoring/), 49 step-by-step labs on your own VMs: stand up Wazuh, onboard Linux and Windows/Sysmon logs, write, test and tune detection rules, triage alerts; [free]
+* [Defend the Org](https://www.defendtheorg.com/), hands-on labs for SOC alert triage, detection engineering, threat hunting and incident response on realistic log data; [partly free]
 * LetsDefend, [Fundamentals of SOC](https://app.letsdefend.io/training/lessons/soc-fundamentals); [partly free]
 * [InfoSecLabs](https://infoseclabs.io/), Hands-on SOC analyst training platform with real-world breach scenarios, 108+ CTF challenges; [partly free]
 * Active Directory specifics:
