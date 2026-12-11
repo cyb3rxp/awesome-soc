@@ -129,6 +129,7 @@ The provided recommendations are based on experience and search.
   * [OneTimeSecret](https://onetimesecret.com/)  
 * **Data analysis tools**:
   * My recommendations: [CyberChef](https://github.com/NextronSystems/CyberChef), [Notepad++](https://notepad-plus-plus.org/downloads/)
+  * Browser-only alternative: [LocalSecTools](https://localsectools.com/) - decoding, IOC extraction and PCAP, EVTX and EML/MSG parsing that run entirely in the browser, with no upload.
 * **Admin tools**: 
   * My recommendations for (free) admin tools: [Azure AD Internals suite](https://aadinternals.com/), [SysInternals Suite](https://learn.microsoft.com/fr-fr/sysinternals/downloads/sysinternals-suite), [MRemoteNG](https://mremoteng.org/)
   * My recommendations for (free) remote deployment tools: [EMCO Remote installer](https://emcosoftware.com/remote-installer)
