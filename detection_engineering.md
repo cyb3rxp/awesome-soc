@@ -36,6 +36,7 @@ This page deals with SOC detection engineering and management (detection use cas
   * Splunk [Stories for Office 365](https://research.splunk.com/stories/office_365_collection_techniques/)
   * [Michel De Crevoisier's Git](https://github.com/mdecrevoisier/SIGMA-detection-rules)
   * [SOC Prime](https://socprime.com/)
+  * [SOC & SIEM Fundamentals](https://github.com/Mitigating-attack/soc-siem-fundamentals) — 156 explained, vendor-neutral SIEM detection rules with MITRE ATT&CK mapping, false-positive notes and 20 Sigma conversions, written for SOC beginners.
 
 ## SIEM standards
 * Yogosha, [SIGMA Rules: how to standardize detections for any SIEM](https://yogosha.com/blog/sigma-rules/)
