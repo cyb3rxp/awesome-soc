@@ -209,6 +209,7 @@ Here is [another example](https://www.infinigate.com/fr/vendors/sekoia/) of an a
   * [Website Profiler Tool](https://builtwith.com/)
   * [File Search engine](https://filepursuit.com/)
   * Hudson Rock, [Free Infostealer Intelligence Toolset](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
+    * [Impostro](https://impostro.com/lookalike-domain-checker) (free lookalike-domain checker, no account: typo/homoglyph variants of a domain that resolve in DNS)
   
 * TOR search:
   * [OnionSearch](https://github.com/megadose/OnionSearch)
