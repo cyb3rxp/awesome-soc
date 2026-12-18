@@ -55,8 +55,10 @@
 
 ## Etat de la menace :
 
-* CERT-FR : [Avis](https://www.cert.ssi.gouv.fr/avis/feed/)
-* CERT-FR : [incidents](https://www.cert.ssi.gouv.fr/cti/feed)
+* CERT-FR
+  * [Evolution des publications vulnérabilités du CERT-FR](https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/)
+  * [Avis](https://www.cert.ssi.gouv.fr/avis/feed/)
+  * [incidents](https://www.cert.ssi.gouv.fr/cti/feed)
 
 * ANSSI :
   * [Panorama 2025 de la cybermenace](https://cyber.gouv.fr/nous-connaitre/publications/panoramas-de-la-cybermenace/panorama-de-la-cybermenace-2025/)
