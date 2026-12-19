@@ -238,7 +238,8 @@ Not working anymore ATOW: EthicalHackersAcademy, [SOC & SIEM Security program: L
 ## Certifications
 * XM Cyber, [Exposure Management Certification](https://xm-cyber.thinkific.com/courses/take/exposure-management-certification)
 
-
+## Online courses
+* CTI Academy, [Cyber Threat Intelligence learning path](https://ctiacademy.io/learning-paths/cyber-threat-intelligence), self-paced course on intelligence requirements, source grading, MITRE ATT&CK, the Diamond Model and competing hypotheses, with 6 case-based investigation missions; [free]
 
 # Recommended offensive security trainings
 
