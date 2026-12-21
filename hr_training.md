@@ -230,6 +230,9 @@ Not working anymore ATOW: EthicalHackersAcademy, [SOC & SIEM Security program: L
 * Microsoft, [New threat actor naming taxonomy](https://www.microsoft.com/en-us/security/blog/2023/04/18/microsoft-shifts-to-a-new-threat-actor-naming-taxonomy/)
 * Google, [Updated cyber threat actor naming system](https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system?hl=en)
 
+## Online courses
+* CTI Academy, [Cyber Threat Intelligence learning path](https://ctiacademy.io/learning-paths/cyber-threat-intelligence), self-paced course on intelligence requirements, source grading, MITRE ATT&CK, the Diamond Model and competing hypotheses, with 6 case-based investigation missions; [free]
+
 ## Certifications 
 * RecordedFuture, [Cyber Threat Intelligence Fundamentals](https://university.recordedfuture.com/page/intelligence-fundamentals-certification)  
 
@@ -237,7 +240,6 @@ Not working anymore ATOW: EthicalHackersAcademy, [SOC & SIEM Security program: L
 
 ## Certifications
 * XM Cyber, [Exposure Management Certification](https://xm-cyber.thinkific.com/courses/take/exposure-management-certification)
-
 
 
 # Recommended offensive security trainings
