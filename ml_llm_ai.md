@@ -148,6 +148,14 @@ This page deals with what Generative AI, AI agents, and machine learning can eff
 * **Field feedback:** quite useful but may be challenging anyhow if the business app is a proprietary one, with almost no open documentation.
 
 
+### Pre-disclosure PDF redaction & metadata verification
+
+* **Context:** a SOC/CSIRT team prepares an incident report, IOC bulletin, or breach disclosure PDF for external sharing after redacting sensitive hostnames, internal IPs, or PII
+* **Elements to be analyzed:** redacted PDF document streams (`/FlateDecode` content streams, hidden annotations, `/Info` and XMP metadata)
+* **Use of LLM/MCP:** run a local, read-only, zero-upload MCP server (for example MIT-licensed [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp), `io.github.Sophon-LLC/sophon-mcp`) from an analyst's IDE or agent workflow to audit whether black-box overlays left underlying text or metadata intact before release.
+* **Field feedback:** effective as a deterministic pre-release hygiene check alongside manual review; encrypted (`/Encrypt`), multi-stage, or non-FlateDecode streams should be treated as uninspected (`signals.uninspected_streams`) rather than assumed clean.
+
+
 ## Watch 
 
 * **Context:** there are more and more papers regarding cyberthreats analysis, plus cybersecurity standards, and all of that is time-consuming to read
