@@ -100,7 +100,7 @@ https://www.nist.gov/document/supplementnicespecialtyareasandworkroleksasandtask
   * https://cyberdefenders.org/blueteam-ctf-challenges/17.
 * [SOC Vel](https://socvel.com/).
 
-## SIEM
+## SIEM & telemetry
 ### **Splunk** 
 * Trainings [free]:
   * [Getting data into Splunk](https://education.splunk.com/Saba/Web_spf/NA10P2PRD105/app/me/learningeventdetail/cours000000000003373?returnurl=common%2Flearningcatalog%2F)
@@ -149,9 +149,10 @@ https://www.nist.gov/document/supplementnicespecialtyareasandworkroleksasandtask
 * Cybrary, [CyberSecurity Fundamentals](https://app.cybrary.it/browse/assessment/cybersecurity-fundamentals);
 * Cybrary, [Defensive Security Fundamentals](https://app.cybrary.it/browse/assessment/defensive-security-fundamentals);
 * Microsoft, [Microsoft Sentinel Ninja](https://forms.office.com/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbR1irKnVJZ_RBhccteqa39A9UN08wTjY4MzROVDhUUFRZRTgwME1HSUlFQS4u);
-* Splunk, [SOC investigation](https://education.splunk.com/Saba/Web_spf/NA10P2PRD105/app/catalog/search?searchText=%22introduction%20to%20Threat%20Hunting%22)
-* Splunk, [Intro to threat hunting](https://education.splunk.com/Saba/Web_spf/NA10P2PRD105/app/catalog/search?searchText=%22introduction%20to%20Threat%20Hunting%22)
-* Amazon, [AWS Security Fundamentals](https://aws.amazon.com/training/digital/aws-security-fundamentals/?nc1=h_ls).
+* Splunk, [SOC investigation](https://education.splunk.com/Saba/Web_spf/NA10P2PRD105/app/catalog/search?searchText=%22introduction%20to%20Threat%20Hunting%22);
+* Splunk, [Intro to threat hunting](https://education.splunk.com/Saba/Web_spf/NA10P2PRD105/app/catalog/search?searchText=%22introduction%20to%20Threat%20Hunting%22);
+* Amazon, [AWS Security Fundamentals](https://aws.amazon.com/training/digital/aws-security-fundamentals/?nc1=h_ls);
+* Cribl, [[Level 1] Cribl Certified User](https://university.cribl.io/path/cribl-certified-user)
 
 
 ### Paid certifications:
