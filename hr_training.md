@@ -98,6 +98,7 @@ https://www.nist.gov/document/supplementnicespecialtyareasandworkroleksasandtask
   * https://cyberdefenders.org/blueteam-ctf-challenges/60;
   * https://cyberdefenders.org/blueteam-ctf-challenges/32;
   * https://cyberdefenders.org/blueteam-ctf-challenges/17.
+* [**CyberJobs.cc alert triage test**](https://cyberjobs.cc/cybersecurity-skills-test/alert-triage): ten short cases on generated logs, new for every person and marked at once, for training or for interviewing an analyst; [free]
 * [SOC Vel](https://socvel.com/).
 
 ## SIEM
