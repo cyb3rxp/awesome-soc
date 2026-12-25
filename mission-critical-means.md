@@ -42,6 +42,7 @@ The provided recommendations are based on experience and search.
   * for a security check-up/assessment, one-shot:
      * quick security assessment of your website: [ImmuniWeb](https://www.immuniweb.com/websec/)
      * quick global EASM assessment: [Praetorian Pius](https://github.com/praetorian-inc/pius)
+     * live TLS and post-quantum readiness assessment with CycloneDX 1.6 CBOM export: [NyxGuard](https://platform.nyxsynth.com/nyxguard)
      * M365/GCP security assessment (community tools): [ScootSuite](https://github.com/nccgroup/ScoutSuite), [SCuBA](https://www.cisa.gov/resources-tools/services/secure-cloud-business-applications-scuba-project)
   * SaaS solutions:
     * WithSecure [Elements Exposure Management](https://www.withsecure.com/en/for-business/platform/xm/)
