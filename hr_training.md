@@ -282,6 +282,7 @@ NB: this is mainly for red/purpleteaming activities.
 
 * [The best BlackHat and DefCon talks of all time](https://portswigger.net/daily-swig/the-best-black-hat-and-def-con-talks-of-all-time)
 * Paul Jerimy, [Security certification roadmap](https://pauljerimy.com/security-certification-roadmap/)
+* CyberJobs.cc, [SOC & Incident Response Salary Benchmarks, Certification Demand & Open Roles](https://cyberjobs.cc/roles/security-operations) (live employer-stated pay ranges, certification demand data, and free RSS/JSON feeds updated every 3 hours)
 * List of the expected legit system services to be found on a Windows 10/11 box, [my Git page](https://github.com/cyb3rxp/awesome-soc/blob/main/legit_Windows_services.md)
 
  
