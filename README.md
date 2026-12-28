@@ -130,6 +130,7 @@ NB: Generally speaking, SOC here refers to detection activity, and CERT/CSIRT to
   * CISCO, [State of AI Security 2026](https://www.cisco.com/site/us/en/products/security/state-of-ai-security.html)
   * ENISA, [ENISA's view on cybersecurity in the frontier AI era](https://www.enisa.europa.eu/publications/enisas-view-on-cybersecurity-in-the-frontier-ai-era)
   * Microsoft [Turning threat reports into detection insights with AI](https://www.microsoft.com/en-us/security/blog/2026/01/29/turning-threat-reports-detection-insights-ai/)
+  * [agenticSOC](https://github.com/nbajpai-code/agenticSOC): MIT-licensed multi-agent SOC reference architecture (Triage, Investigation, Response) built with LangGraph, featuring HITL containment gates, MITRE ATT&CK mapping, optional SIEM/SOAR connectors, and a 16-alert triage benchmark suite
 * **Management**:
   * Gartner, [Cybersecurity business value benchmark](https://emtemp.gcom.cloud/ngw/globalassets/en/doc/documents/775537-gartner-cybersecurity-business-value-benchmark-1st-generation.pdf)
   * CrowdStrike, [State of SIEM market 2025](https://go.crowdstrike.com/rs/281-OBQ-266/images/Whitepaper2025StateofSIEMMarketCribl.pdf?version=0)
