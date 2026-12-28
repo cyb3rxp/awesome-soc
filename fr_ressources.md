@@ -66,6 +66,8 @@
  
 * Ministère de l'Intérieur (COMCYBER-MI), [Rapport annuel sur la cybercriminalité 2026](https://www.interieur.gouv.fr/sites/minint/files/medias/documents/2026-04/Rapport-cybercriminalite2026-WebA.pdf)
 
+* Observatoire cyber France, [chiffres clef pour 2025](https://www.data.gouv.fr/datasets/observatoire-de-la-cybermenace-en-france-chiffres-sources-2025-anssi-cnil-cybermalveillance-gendarmerie-enisa)
+
 * Microsoft, [Rapport Digital Defense Report 2025](https://news.microsoft.com/source/emea/2025/10/lextorsion-et-les-rancongiciels-sont-a-lorigine-de-plus-de-la-moitie-des-cyberattaques/?lang=fr)
 
 * CLUSIF, [Panocrim 2025](https://clusif.fr/replay/voir-ou-revoir-le-panorama-de-la-cybercriminalite-janvier-2025/)
