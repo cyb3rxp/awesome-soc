@@ -46,6 +46,7 @@ We use the commonly adopted NIST SP 800-61 lifecycle labels for operational read
        * review in priority any item reported as "IOC" in the report.
    * [365Inspect](https://github.com/soteria-security/365Inspect)
    * [Sparrow](https://github.com/cisagov/Sparrow)
+   * [m365-first-hour-toolkit](https://github.com/gregnmitchell/m365-first-hour-toolkit) — Read-only scripts for checking inbox rules, forwarding, OAuth consents, MFA methods, and disabled-user leftovers.
 
 
 # 3) User/mailbox checks
