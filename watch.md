@@ -25,6 +25,7 @@ This page deals with IT/cybersecurity watch (recommended sources and tools)
     
 * Known exploited vulnerabilities +0days: 
   * [CISA catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+  * [SOLAS Intel](https://solasintel.com/zero-days/) (zero-days and exploited vulnerabilities in priority order, with their sources, exploitation status, proof of concept and fix; no account needed)
   * [Top 0days "in the wild"](https://docs.google.com/spreadsheets/d/1lkNJ0uQwbeC1ZTRrxdtuPLCIl7mlUreoKfSIgajnSyY/edit?gid=1331951416#gid=1331951416)
   * [ZeroDayClocl](https://zerodayclock.com/)
 * LinkedIn / Twitter:
