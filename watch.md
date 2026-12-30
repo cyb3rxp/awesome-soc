@@ -22,6 +22,8 @@ This page deals with IT/cybersecurity watch (recommended sources and tools)
   * Kaspersky [SecureList](https://securelist.com/feed/)
   * [ProofPoint](https://www.proofpoint.com/us/rss.xml)
   * [Defend.Network](https://defend.network/feed.xml) (free daily cyber threat briefings and weekly vulnerability reports)
+  * FrenchBreaches, [Data leaks](https://frenchbreaches.com/feed.xml)
+  * FrenchBreaches, [Blog](https://frenchbreaches.com/blog/feed.xml)
     
 * Known exploited vulnerabilities +0days: 
   * [CISA catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
