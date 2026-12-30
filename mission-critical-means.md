@@ -107,6 +107,7 @@ The provided recommendations are based on experience and search.
   * My recommendation for pure malware analysis, under Linux: [Remnux](https://remnux.org/).
 * **Incident maangement tracker**: 
   * My recommendations: [Timesketch](https://timesketch.org/), [DFIR IRIS](https://dfir-iris.org/)
+  * [KhietLabs Ops](https://github.com/KhietLabs/KhietLabs-Ops) — Self-hosted shift handover tracker that keeps outgoing analysts accountable for Wazuh and Zabbix incidents until the incoming shift explicitly accepts.
 * **Scanners**:
   * IOC scanners:
     * My recommendations: [Loki](https://github.com/Neo23x0/Loki), [DFIR-ORC](https://github.com/dfir-orc)
