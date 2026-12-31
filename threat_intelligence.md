@@ -189,6 +189,7 @@ Here is [another example](https://www.infinigate.com/fr/vendors/sekoia/) of an a
   * CVE research websites:
     *  [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/)
     *  [CVE Details](https://www.cvedetails.com/)
+    *  [vimplement CISA KEV & NVD CVE Lookup](https://vimplement-tools.pages.dev/cve-kev-lookup/) — Free browser lookup cross-referencing US CISA Known Exploited Vulnerabilities with NIST NVD CVE 2.0 records, ransomware campaign flags, CVSS scores, and remediation due dates.
   * Cisco, [Reputation Chech](https://www.talosintelligence.com/)
   * IBM, [Reputation Check](https://exchange.xforce.ibmcloud.com/)
   * [IP Reputation Check](https://www.abuseipdb.com/)
