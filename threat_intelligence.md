@@ -189,6 +189,7 @@ Here is [another example](https://www.infinigate.com/fr/vendors/sekoia/) of an a
   * CVE research websites:
     *  [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/)
     *  [CVE Details](https://www.cvedetails.com/)
+    *  [ResilientX Security Community](https://community.resilientx.com/cve) (CVE search you can filter by CVSS, EPSS, CISA KEV and the EU's exploited list; free, no account needed)
   * Cisco, [Reputation Chech](https://www.talosintelligence.com/)
   * IBM, [Reputation Check](https://exchange.xforce.ibmcloud.com/)
   * [IP Reputation Check](https://www.abuseipdb.com/)
