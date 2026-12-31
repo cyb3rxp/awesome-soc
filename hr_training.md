@@ -64,6 +64,7 @@ https://www.nist.gov/document/supplementnicespecialtyareasandworkroleksasandtask
 
 ## Hands-on trainings
 * Cybersecurity101, [Security Monitoring Labs](https://cybersecurity101.net/labs/security-monitoring/), 49 step-by-step labs on your own VMs: stand up Wazuh, onboard Linux and Windows/Sysmon logs, write, test and tune detection rules, triage alerts; [free]
+* Codelivly, [SOC Analyst Level 1 career path](https://codelivly.com/career-paths/soc-analyst-level-1), ordered learning paths on log analysis, SIEM, alert triage and incident response, with exercises in the browser; [free, account needed]
 * LetsDefend, [Fundamentals of SOC](https://app.letsdefend.io/training/lessons/soc-fundamentals); [partly free]
 * [InfoSecLabs](https://infoseclabs.io/), Hands-on SOC analyst training platform with real-world breach scenarios, 108+ CTF challenges; [partly free]
 * Active Directory specifics:
