@@ -24,6 +24,7 @@ This page deals with IT/cybersecurity watch (recommended sources and tools)
   * [Defend.Network](https://defend.network/feed.xml) (free daily cyber threat briefings and weekly vulnerability reports)
   * FrenchBreaches, [Data leaks](https://frenchbreaches.com/feed.xml)
   * FrenchBreaches, [Blog](https://frenchbreaches.com/blog/feed.xml)
+  * [BreachLedger](https://harbour-tools.github.io/breach-ledger/feed.xml) — Daily RSS feed of US statutory data breach filings from 7 official portals (CA/TX/WA/OR/DE AGs, SEC 8-K Item 1.05, HHS OCR).
     
 * Known exploited vulnerabilities +0days: 
   * [CISA catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
