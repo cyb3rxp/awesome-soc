@@ -162,6 +162,7 @@ Here is [another example](https://www.infinigate.com/fr/vendors/sekoia/) of an a
      * [Clanker Use case](https://clankerusecase.com/intel/iocs.csv) (cf. [About](https://clankerusecase.com/about.html));
      * FastFire, [DeepDarkCTI](https://github.com/fastfire/deepdarkCTI)
      * ClickFix, [C2 tracker](https://www.clickfix.pro/c2_tracker.php)
+     * [Sumlator](https://sumlator.com) (free, zero-auth domain/IP/ASN/brand-ownership OSINT, reverse HTML/header search, TLS/SPF/DMARC security posture, aggregate web CVE telemetry, CLI and 28-tool MCP server at [sumlator-mcp](https://github.com/sumlator/sumlator-mcp));
   * To go further, some lists of feeds that could be of interest:
     * [Covert.io list](http://www.covert.io/threat-intelligence/);
     * [Bert JanP](https://github.com/Bert-JanP/Open-Source-Threat-Intel-Feeds/tree/main);
