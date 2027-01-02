@@ -68,6 +68,7 @@ This page deals with what Generative AI, AI agents, and machine learning can eff
 
 ## Knowledge base: articles & videos
 * Jivoi, [Awesome ML for cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity)
+* Puliczek, [Awesome MCP Security](https://github.com/Puliczek/awesome-mcp-security): papers, incident write-ups and tools about Model Context Protocol security
 * CISA, [AI related publications](https://www.cisa.gov/ai)
 * Youtube, [AI Is Dangerous, but Not for the Reasons You Think | Sasha Luccioni](https://www.youtube.com/watch?v=eXdVDhOGqoE)
 
